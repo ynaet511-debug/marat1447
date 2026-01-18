@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Imsakiye 1447",
+  "description": "A beautiful and functional Ramadan Imsakiye application with prayer times, remaining time countdown, and a modern Islamic UI design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
